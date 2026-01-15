@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**isunuoya-izata/isunuoya-izata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Isunuoya Izata Iheanyichukuw 👋
 
-Here are some ideas to get you started:
+Entry-level Cybersecurity and IT Systems professional with experience in IT support, system administration, and secure web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interests
+- Cybersecurity & SOC operations
+- Vulnerability assessment
+- Security awareness
+- IT automation
+
+### Tools & Skills
+- OWASP ZAP
+- Microsoft 365
+- IT Support & IAM
+- HTML, CSS, JavaScript, React
+- Python (learning)
+
+### Current Focus
+- Google Cybersecurity Professional Certificate
+- Building hands-on cybersecurity and SOC projects
